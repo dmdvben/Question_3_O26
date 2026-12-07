@@ -1,0 +1,11 @@
+[project]
+name = "question-3-o26"
+version = "0.1.0"
+description = "The daily bike counts of three counting stations, from the course API"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.1.1",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
